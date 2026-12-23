@@ -3,7 +3,7 @@
 Python open-source contributor focused on scientific computing. I contribute bug fixes and regression tests to **SciPy** and **SymPy**, and I'm preparing for Google Summer of Code 2027.
 
 <p align="center">
-  <img src="assets/scientific-python-profile.svg" alt="Profile graphic: two merged SciPy and SymPy contributions, with Python and regression-testing skills" width="100%" />
+  <img src="assets/scientific-python-profile.svg" alt="Terminal-style profile with ASCII robot, verified SciPy and SymPy contributions, selected skills, and public GitHub statistics" width="100%" />
 </p>
 
 ## Open-source contributions
