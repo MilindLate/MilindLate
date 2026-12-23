@@ -17,14 +17,15 @@
 <img align="right" alt="Coding GIF" width="280" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" />
 
 
-- 🚁 Building **autonomous drones that actually fly** — not just simulations
-- 🏆 **AIR 4 at ISRO IRoC-U 2025** out of 1,600+ competing teams
-- 🧠 Obsessed with **Edge AI** — because cloud latency has no place in real-time robotics
-- 📄 Published in **IEEE & Springer Nature** — yes, at undergrad level
-- 🎓 **Google Student Ambassador** (GID 5926) · **SIH 2025 Finalist** · **IIT Bombay e-Yantra**
-- 💬 Ask me about **ROS2, YOLOv8, sensor fusion, or why my drone just crashed**
-- 📫 Reach me at **[milindlate9@gmail.com](mailto:milindlate9@gmail.com)**
-- ⚡ Fun fact: **I train models to see the world. Still working on training myself to sleep.**
+Hi, I'm Milind Late
+
+AI, robotics, and full-stack developer focused on computer vision, machine learning, and open-source software.
+
+I build systems involving NVIDIA Jetson, ROS 2, Python, FastAPI, React, and TypeScript.
+
+Featured work: UAV landing detection, fraud detection, maritime intelligence, and micro-ROS.
+
+Open to software engineering, AI/ML, and robotics opportunities.
 
 <br clear="right"/>
 
