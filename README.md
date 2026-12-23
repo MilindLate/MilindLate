@@ -2,9 +2,13 @@
 
 Python open-source contributor focused on scientific computing. I contribute bug fixes and regression tests to **SciPy** and **SymPy**, and I'm preparing for Google Summer of Code 2027.
 
+<p align="center">
+  <img src="assets/scientific-python-profile.svg" alt="Profile graphic: two merged SciPy and SymPy contributions, with Python and regression-testing skills" width="100%" />
+</p>
+
 ## Open-source contributions
 
-- **SciPy:** [Promoted sparse ufunc outputs to preserve the expected dtype](https://github.com/scipy/scipy/pull/26873) — merged.
+- **SciPy:** [Promoted sparse ufunc outputs to preserve the expected dtype](https://github.com/scipy/scipy/pull/26873) — merged. [Review and code changes](https://github.com/scipy/scipy/pull/26873/files)
 - **SymPy:** [Fixed a trigonometric simplification transformation for odd cosine powers](https://github.com/sympy/sympy/pull/31796) — merged.
 
 I value small, reviewable changes backed by regression tests and careful handling of edge cases.
