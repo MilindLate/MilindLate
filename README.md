@@ -21,11 +21,11 @@ Hi, I'm Milind Late
 
 AI, robotics, and full-stack developer focused on computer vision, machine learning, and open-source software.
 
-I build systems involving NVIDIA Jetson, ROS 2, Python, FastAPI, React, and TypeScript.
+I build systems involving GenAI, Agentic AI, LLM, GNN, MLops, ROS 2, Python, FastAPI, React, and TypeScript.
 
-Featured work: UAV landing detection, fraud detection, maritime intelligence, and micro-ROS.
+Featured work: Automation , anomalously Detection , Agile Methodology, agent building , Software development
 
-Open to software engineering, AI/ML, and robotics opportunities.
+Open to software engineering, AI/ML, research & analysis  and robotics opportunities.
 
 <br clear="right"/>
 
